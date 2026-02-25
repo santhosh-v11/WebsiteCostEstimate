@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- <link rel="icon" type="image/svg+xml" href="/vite.svg" /> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./src/style.css">
+
+  <title>website-cost-calculator</title>
+</head>
+
+<body class="  bg-no-repeat bg-cover    bg-[url(../imgs/bggradi.png)]">
+  <nav class="  px-2 rounded-b-4xl  bg-white/20 backdrop-blur-sm flex justify-between items-center ">
+    <p class=" p-4 text-2xl text-violet-800 font-new font-semibold italic">Website's Cost Calculator</p>
+    <div class="p-4 text-lg font-sn max-md:hidden space-x-4 ">
+      <a href="#">Calculate</a>
+      <a href="#">Packages</a>
+      <a href="#"
+        class="bg-yellow-500/90 text-white p-2 rounded-full hover:shadow-md hover:shadow-amber-800 transition duration-300">Contact
+        Us</a>
+    </div>
+  </nav>
+  <main class="grid grid-cols-5 h-full p-2 items-center lg:px-40 relative max-md:grid-cols-1 max-lg:grid-cols-2 md:space-x-4 md:p-5 max-lg:px-0  overflow-y-auto ">
+    <div id="formSection" class="steps col-span-3 pt-2">
+      <!--Page 1-->
+    <section class=" shadow-2xl rounded-t-2xl p-2  bg-white   font-sn step  " data-step="1">
+      <p class="text-xl border-b-2 border-b-gray-400 pt-1 ">Customize Your Website</p>
+      <div class="p-2">
+        <p class="py-2 text-lg font-semibold">Website Type</p>
+        <!--1.Web types-->
+        <div class="grid grid-cols-3 gap-x-5 mx-auto w-fit">
+          <label class="cursor-pointer block">
+            <input type="radio" class="peer sr-only" name="website-type" data-name="static/Info website" value="10000" />
+            <div class="mt-2 rounded-2xl border border-slate-200  p-4 transition hover:border-blue-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:shadow-sm text-center">
+              <img src="./imgs/static.png" class="w-16 mb-2 mx-auto" />
+              <p class="font-medium">Static / Information</p>
+            </div>
+          </label>
+          <label class="cursor-pointer block">
+            <input type="radio" class="peer sr-only" name="website-type" data-name="Dynamic website" value="15000" />
+            <div class="mt-2 rounded-2xl border border-slate-200  p-4 transition hover:border-blue-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:shadow-sm">
+              <img src="./imgs/dynamic.png" class="w-16 mb-2 mx-auto" />
+              <p class="font-medium text-center">Dynamic Website</p>
+            </div>
+          </label>
+          <label class="cursor-pointer block">
+            <input type="radio" class="peer sr-only" name="website-type" data-name="Corprate website" value="20000" />
+            <div class="mt-2 rounded-2xl border border-slate-200  p-4 transition hover:border-blue-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:shadow-sm">
+              <img src="./imgs/corp.png" class="w-16 mb-2 mx-auto" />
+              <p class="font-medium text-center">Corprate Website</p>
+            </div>
+          </label>
+          <label class="cursor-pointer block">
+            <input type="radio" class="peer sr-only" name="website-type" data-name="Portfolio/Landing site" value="10000" />
+            <div class="mt-2 rounded-2xl border border-slate-200  p-4 transition hover:border-blue-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:shadow-sm">
+              <img src="./imgs/portfolio.png" class="w-16 mb-2 mx-auto" />
+              <p class="font-medium text-center">Portfolio / Landing Page</p>
+            </div>
+          </label>
+          <label class="cursor-pointer block">
+            <input type="radio" class="peer sr-only" name="website-type" data-name="E-com site" value="22000" />
+            <div class="mt-2 rounded-2xl border border-slate-200  p-4 transition hover:border-blue-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:shadow-sm">
+              <img src="./imgs/e-com.png" class="w-16 mb-2 mx-auto" />
+              <p class="font-medium text-center">E-commerce</p>
+            </div>
+          </label>
+          <label class="cursor-pointer block">
+            <input type="radio" class="peer sr-only" name="website-type" data-name="Web App" value="25000" />
+            <div class="mt-2 rounded-2xl border border-slate-200  p-4 transition hover:border-blue-600 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:shadow-sm">
+              <img src="./imgs/web app.png" class="w-16 mb-2 mx-auto" />
+              <p class="font-medium text-center">Web App</p>
+            </div>
+          </label>
+      
+        </div>
+        <!--design complex-->
+        <!-- <div class="pt-2">
+          <p class="py-2 text-lg font-semibold">Design Complexity</p>
+          <select name="design" id="design" class="px-3 p-2 border rounded-md border-slate-200 hover:border-blue-600  focus:outline-0 focus:border-2 focus:border-blue-700  ">
+            <option  data-name="Template" value="2000">Template Based Design</option>
+            <option  data-name="Customize design" value="5000">Customize design(minor change)</option>
+            <option  data-name="Customize UI/UX" value="10000">Fully Customizes Design UI/Ux</option>
+          </select>
+        </div> -->
+        <!--2.no of pages-->
+        <div class="py-2">
+          <p class="py-2 text-lg font-semibold">Number of Pages</p>
+          <div class="flex flex-wrap gap-3 space-y-3 pt-2">
+            <label class="">
+            <input type="radio" class="peer sr-only" name="Pages" data-num="4" value="0">
+            <span class="border border-slate-200 p-2 rounded-2xl hover:border-blue-600 peer-checked:bg-blue-50 peer-checked:border-blue-600">1 - 4 Pagess</span>
+          </label>
+          <label for="page" class=" ">
+            <input id="page" type="radio" class="sr-only peer" name="Pages" value="5000" data-num="10">
+            <span class="border border-slate-200 p-2 rounded-2xl hover:border-blue-600 peer-checked:bg-blue-50 peer-checked:border-blue-600">5 - 10 Pages</span>
+          </label>
+          <label class="">
+            <input type="radio" class="peer sr-only" name="Pages" value="10000" data-num="15">
+            <span class="border border-slate-200 p-2 rounded-2xl hover:border-blue-600 peer-checked:bg-blue-50 peer-checked:border-blue-600">10 - 15 Pages</span>
+          </label>
+          <label  class=" ">
+            <input  type="radio" class="sr-only peer" name="Pages" value="20000" data-num="20">
+            <span class="border border-slate-200 p-2 rounded-2xl hover:border-blue-600 peer-checked:bg-blue-50 peer-checked:border-blue-600">15 - 20 Pages</span>
+          </label>
+          </div>
+        </div>
+        <!--3.Domain host-->
+        <div class="pt-4">
+          <p class="font-semibold">Do You Want Domain, Hoisting and official email id </p>
+          <div class="flex items-center gap-x-5 justify-around pt-3">
+            <label class="flex-1" >
+              <input type="checkbox" name="Domain" value="3000"  class="peer sr-only checkbox">
+              <div class="peer-checked:bg-blue-50 peer-checked:border-blue-600 p-2 px-2 rounded-2xl hover:border-blue-600  border border-slate-200">
+                <img src="./imgs/domain.png" class="w-16 mx-auto"  alt="">
+                <div class="relative group text-center">
+                <span >Domain <i class="fa-solid fa-circle-question text-center "></i></span>
+                <div class="info p-2 text-sm w-72 hidden group-hover:block absolute left-1/2 -translate-x-1/2 top-full border border-gray-400 bg-white/60">
+                <p class="font-semibold">What is domain name and why it is needed?</p>
+                <p class="text-gray-600">Domain name identifies Your website address and email address.<br>For Example:-www.domainname.com</p>
+                </div>
+                </div>
+              </div>
+            </label>
+            <label class="flex-1">
+              <input type="checkbox" name="Hoisting" value="10000"  class="peer sr-only checkbox">
+              <div class="peer-checked:bg-blue-50 peer-checked:border-blue-600 p-2 px-2 rounded-2xl hover:border-blue-600  border border-slate-200">
+                <img src="./imgs/hoisting.png" class="w-16 mx-auto"  alt="">
+                <div class="relative group text-center">
+                <span >Hoisting <i class="fa-solid fa-circle-question text-center "></i></span>
+                <div class="info p-2 text-sm w-72 hidden group-hover:block absolute left-1/2 -translate-x-1/2 top-full border border-gray-400 bg-white/60">
+                <p class="font-semibold">What is hosting used for?</p>
+                <p class="text-gray-600">When a hosting provider allocates space on a web server for a website to stories its files</p>
+                </div>
+                </div>
+              </div>
+            </label>
+            <label class="flex-1">
+              <input type="checkbox" name="email" value="0"  class="peer sr-only checkbox">
+              <div class="peer-checked:bg-blue-50 peer-checked:border-blue-600 p-2 px-2 rounded-2xl hover:border-blue-600  border border-slate-200">
+                <img src="./imgs/email.png" class="w-16 mx-auto"  alt="">
+                <div class="relative group text-center">
+                <span >official email id <i class="fa-solid fa-circle-question text-center "></i></span>
+                <div class="info p-2 text-sm w-72 hidden group-hover:block absolute left-1/2 -translate-x-1/2 top-full border border-gray-400 bg-white/60">
+                <p class="font-semibold">What is Professional email id?</p>
+                <p class="text-gray-600">a professional email address is one that has your business name in it, in the form of a domain name.<br>For Example:-info@domainname.com</p>
+                </div>
+                </div>
+              </div>
+            </label>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Page 2-->
+    <section class="shadow-2xl rounded-t-2xl p-4 bg-white font-sn step hidden" data-step="2">
+      <!--1.design complex-->
+        <div class="pt-2 mb-2">
+          <p class="pb-2 text-lg font-semibold">Design Complexity</p>
+          <select name="design" id="design" class="px-3 p-2 border rounded-md border-slate-200 hover:border-blue-600  focus:outline-0 focus:border-2 focus:border-blue-700  ">
+            <option  data-name="Template" value="2000">Template Based Design</option>
+            <option  data-name="Customize design" value="5000">Customize design(minor change)</option>
+            <option  data-name="Customize UI/UX" value="10000">Fully Customizes Design UI/Ux</option>
+          </select>
+        </div>
+
+      <!--2.Page names-->
+      <p class="font-semibold text-lg py-2">Page Names </p>
+      <div class="py-2 flex flex-wrap gap-2 gap-y-3" id="Pages">
+      <!--coded in js-->
+      </div>
+      
+    <!--3.Services -->
+    <p class="font-semibold text-lg py-2 ">Services</p>
+      <div class="py-2 flex flex-wrap gap-2 gap-y-6">
+        <label class="cursor-pointer">
+          <input type="checkbox" name="service" class="sr-only peer" data-name="SEO" value="10000">
+          <span class="px-2 p-2 border border-blue-200 rounded-lg peer-checked:bg-blue-100 peer-checked:border-blue-600" >SEO</span>
+        </label>
+        <label class="cursor-pointer">
+          <input type="checkbox" name="service" class="sr-only peer" data-name="Social Media Manage" value="9000">
+          <span class="px-2 p-2 border border-blue-200 rounded-lg peer-checked:bg-blue-100 peer-checked:border-blue-600" >Social Media Management</span>
+        </label>
+        <label class="cursor-pointer">
+          <input type="checkbox" name="service" class="sr-only peer" data-name="Content manage" value="10000">
+          <span class="px-2 p-2 border border-blue-200 rounded-lg peer-checked:bg-blue-100 peer-checked:border-blue-600" >Content Management</span>
+        </label>
+        <label class="cursor-pointer">
+          <input type="checkbox" name="service" class="sr-only peer" data-name="Site maintain" value="5000">
+          <span class="px-2 p-2 border border-blue-200 rounded-lg peer-checked:bg-blue-100 peer-checked:border-blue-600" >Site Maintance</span>
+        </label>
+      </div>
+      <!--Functs-->
+      <p class="font-semibold text-lg py-2">Functionality Integrate</p>
+      <div class="grid grid-cols-3 gap-5 p-5 max-sm:grid-cols-2">
+          <label class="cursor-pointer">
+            <input type="checkbox" name="fun" class="sr-only peer " data-name="Live Chat Bot" value="8000">
+              <div class="border border-blue-200 w-40 p-2 flex justify-center items-center flex-col peer-checked:bg-blue-100 peer-checked:border-blue-600 \ rounded-2xl  "> 
+                <img src="./imgs/chtbot.png" class="w-18" alt="">
+                  <p  class="">Live Chat Bot</p>
+                </div>
+              </label>
+        <label class="cursor-pointer">
+            <input type="checkbox" name="fun" class="sr-only peer" data-name="Payment Gateway" value="10000">
+        <div class="border border-blue-200 w-40 p-2 flex justify-center items-center flex-col peer-checked:bg-blue-100 peer-checked:border-blue-600 \ rounded-2xl  ">
+          <img src="./imgs/pay.png" class="w-18" alt="">
+          <p  class="">Payment Gateway</p>
+        </div>
+        </label>
+        <label class="cursor-pointer">
+            <input type="checkbox" name="fun" class="sr-only peer" data-name="WhatsApp Chat" value="5000">
+        <div class="border border-blue-200 w-40 p-2 flex justify-center items-center flex-col peer-checked:bg-blue-100 peer-checked:border-blue-600 \ rounded-2xl ">
+          <img src="./imgs/wtsp.png" class="w-18" alt="">
+          <p  class="">Whatsapp Chat </p>
+        </div>
+        </label>
+        <label class="cursor-pointer">
+            <input type="checkbox" name="fun" class="sr-only peer"  data-name="Google MyBusiness Page" value="7000">
+        <div class="border w-40 border-blue-200  p-2 flex justify-center items-center flex-col peer-checked:bg-blue-100 peer-checked:border-blue-600 \ rounded-2xl ">
+          <img src="./imgs/gpay.png" class="w-18" alt="">
+          <p class=""> Google MyBusiness Page</p>
+        </div>
+        </label>
+        <label class="cursor-pointer">
+            <input type="checkbox" name="fun" class="sr-only peer" data-name="Analytics Integration" value="5000">
+        <div class="border border-blue-200 w-40 p-2 flex justify-center items-center flex-col peer-checked:bg-blue-100 peer-checked:border-blue-600 \ rounded-2xl ">
+          <img src="./imgs/api.png" class="w-18" alt="">
+          <p  class="">Smart API</p>
+        </div>
+        </label>
+      </div>
+    </section>
+    <div class=" p-10 pt-2 bg-white rounded-b-2xl shadow-2xl flex justify-between ">
+      <button class="border-2 border-amber-300 p-2 px-4 rounded-2xl font-light  " id="back">Previous </button>
+      <button class="bg-amber-300 p-2 px-4 rounded-2xl font-light  " id="next">Next </button>
+    </div>
+    </div>
+    <!--Quotation bill-->
+    <aside id="billSection" class="relative mx-auto col-span-2 rounded-2xl  max-lg::w-sm bg-white/10 backdrop-blur-sm max-md:w-full sm:w-md mt-5  h-96 ">
+      <p class="p-2 text-white font-sn text-2xl rounded-t-2xl bg-violet-500 backdrop-blur-sm">Your Order</p>
+      <p id="msg" class="fixed text-center left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 font-semibold text-lg"><i class="fa-regular fa-hand-point-left"></i>Choose you Requirement and Get the Price</p>
+      <div class="list flex flex-col justify-between p-4 font-sn text-lg">
+        <ul class="list  space-y-2">
+
+        </ul>
+
+
+      </div>
+      <div id="billTotal" class="p-4 border-t hidden border-gray-300 fixed bottom-0 left-0 w-full bg-white/20  backdrop-blur-sm rounded-b-2xl">
+        <p class="p-2 text-xl font-semibold text-right">Total: ₹<span id="total">0</span></p>
+      </div>
+
+    </aside>
+
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
